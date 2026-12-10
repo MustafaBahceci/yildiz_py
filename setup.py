@@ -15,7 +15,7 @@ setup(
     zip_safe=True,
     maintainer='mustafa',
     maintainer_email='printfmuba@gmail.com',
-    description='TODO: Package description',
+    description='Kaplumbaga ile yildiz cizme',
     license='TODO: License declaration',
     extras_require={
         'test': [
@@ -24,6 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'yildiz_ciz = yildiz_py.yildiz_ciz:main',
         ],
     },
 )
